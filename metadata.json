@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Aznabakiyev",
+  "description": "Точная копия сайта Dr. Aznabakiyev - All on 4 и All on 6 имплантация в Алматы. Сохранение шрифтов, цветов, изображений и всех стилей.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
